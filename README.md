@@ -19,7 +19,7 @@
 ### 方式一：命令行一键安装（推荐）
 
 ```bash
-npx skills add sptang2026/mixstar-skill
+npx skills add sptang2026/spt-mixstar
 ```
 
 ### 方式二：手动克隆到你的 Agent Skills 目录
@@ -28,13 +28,13 @@ npx skills add sptang2026/mixstar-skill
 
 ```bash
 # 通用 Agent 目录（Codex / 通用 CLI）
-git clone https://github.com/sptang2026/mixstar-skill.git ~/.agents/skills/mixstar
+git clone https://github.com/sptang2026/spt-mixstar.git ~/.agents/skills/mixstar
 
 # Claude Code
-git clone https://github.com/sptang2026/mixstar-skill.git ~/.claude/skills/mixstar
+git clone https://github.com/sptang2026/spt-mixstar.git ~/.claude/skills/mixstar
 
 # Google Antigravity
-git clone https://github.com/sptang2026/mixstar-skill.git ~/.gemini/config/skills/mixstar
+git clone https://github.com/sptang2026/spt-mixstar.git ~/.gemini/config/skills/mixstar
 ```
 
 ## 怎么用
@@ -54,7 +54,7 @@ git clone https://github.com/sptang2026/mixstar-skill.git ~/.gemini/config/skill
 ## 目录结构
 
 ```text
-mixstar-skill/
+spt-mixstar/
 ├── SKILL.md                      # Skill 主入口与完整交互流程
 ├── agents/
 │   └── openai.yaml               # Codex / OpenAI Agent 界面元数据
