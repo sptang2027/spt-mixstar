@@ -184,4 +184,4 @@ spt-mixstar/
 
 ---
 
-<sub>由 <a href="https://github.com/sptang2027">超级TANG (@sptang2027)</a> 制作 · 如果这套 Skill 帮到了你，欢迎顺手点一个 Star。</sub>
+<sub>由 <a href="https://github.com/sptang2027">超级TANG (@sptang2027)</a> 制作</sub>
