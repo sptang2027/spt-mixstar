@@ -8,7 +8,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-4E6B84?style=flat-square" alt="MIT License"></a>
 </p>
 
-把你上传的人像自然融入经典电影或剧集场景，与主演或经核实的小众配角同框合影。
+上传一张照片，直接“参演”你最爱的经典电影或剧集——把你自然放进真实剧情名场面，自动贴合原片年代戏服、布光与胶片质感，和主演或冷门配角演同一场对手戏，就像真的参与了这部电影的拍摄一样。
 
 纯独立 Agent Skill，直接调用你当前 Agent（Antigravity、Claude Code、Codex、Cursor 等）自带的推理、检索和生图能力，无需注册登录、无需配置后端数据库，也不依赖任何第三方网站接口。
 
