@@ -12,6 +12,74 @@
 
 纯独立 Agent Skill，直接调用你当前 Agent（Antigravity、Claude Code、Codex、Cursor 等）自带的推理、检索和生图能力，无需注册登录、无需配置后端数据库，也不依赖任何第三方网站接口。
 
+## 🎬 成片展示（正片级电影同框剧照）
+
+支持自由切换 **16:9 宽银幕**、**4:3 经典银幕**、**3:4** 与 **9:16** 比例，保留你的面部特征并自动匹配原片年代戏服、布光与胶片颗粒，让你像真正参演一样融入电影画面：
+
+### 16:9 宽银幕电影同框
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/examples/01-harry-potter-duo-16x9.jpg" width="100%" alt="16:9 哈利波特与火焰杯双人飞天扫帚战火龙" /><br />
+      <sub><strong>16:9</strong> · 《哈利·波特与火焰杯》双人空中战火龙</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/examples/02-harry-potter-solo-16x9.jpg" width="100%" alt="16:9 哈利波特三强争霸赛金蛋时刻" /><br />
+      <sub><strong>16:9</strong> · 《哈利·波特与火焰杯》三强争霸赛夺金蛋</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/examples/03-fantastic-four-bridge-16x9.jpg" width="100%" alt="16:9 神奇四侠布鲁克林大桥护盾场景" /><br />
+      <sub><strong>16:9</strong> · 《神奇四侠》布鲁克林大桥能量护盾</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/examples/04-action-warehouse-16x9.jpg" width="100%" alt="16:9 动作大片工业仓库对戏剧照" /><br />
+      <sub><strong>16:9</strong> · 动作大片工业仓库双人对戏</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/examples/05-into-the-blue-16x9.jpg" width="100%" alt="16:9 碧海追踪深海沉船探险剧照" /><br />
+      <sub><strong>16:9</strong> · 《碧海追踪》深海沉船探险</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/examples/06-euphoria-neon-16x9.jpg" width="100%" alt="16:9 亢奋霓虹紫蓝胶片特写" /><br />
+      <sub><strong>16:9</strong> · 《亢奋》霓虹光影胶片特写</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/examples/07-harry-potter-battle-16x9.jpg" width="100%" alt="16:9 哈利波特霍格沃茨大战剧照" /><br />
+      <sub><strong>16:9</strong> · 《哈利·波特》霍格沃茨魔法大战</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/examples/08-endgame-tokyo-rain-16x9.jpg" width="100%" alt="16:9 复仇者联盟4东京雨夜浪人对决" /><br />
+      <sub><strong>16:9</strong> · 《复仇者联盟4》东京雨夜对决</sub>
+    </td>
+  </tr>
+</table>
+
+### 4:3 经典银幕比例
+
+<table>
+  <tr>
+    <td align="center" width="33.3%">
+      <img src="./assets/examples/09-fantastic-four-holo-4x3.jpg" width="100%" alt="4:3 神奇四侠巴克斯特全息月球实验室剧照" /><br />
+      <sub><strong>4:3</strong> · 《神奇四侠》全息月球实验室</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="./assets/examples/07-fantastic-four-lab-4x3.jpg" width="100%" alt="4:3 神奇四侠巴克斯特全息作战台剧照" /><br />
+      <sub><strong>4:3</strong> · 《神奇四侠》巴克斯特作战台</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="./assets/examples/08-hannibal-kitchen-4x3.jpg" width="100%" alt="4:3 汉尼拔经典厨房对手戏剧照" /><br />
+      <sub><strong>4:3</strong> · 《汉尼拔》经典厨房对手戏</sub>
+    </td>
+  </tr>
+</table>
+
 ## 能做什么
 
 - **分步引导出片**：上传照片 → 选电影（内置 6 部经典快捷入口，也支持任意电影/剧集）→ 选同框角色（兼顾主角与小众配角）→ 选真实剧情场景或开盲盒 → 设置比例、清晰度与数量（1–3 张）→ 生成同框照。
@@ -87,6 +155,7 @@ spt-mixstar/
 ├── agents/
 │   └── openai.yaml               # Codex / OpenAI Agent 界面元数据
 ├── assets/
+│   ├── examples/                 # 16:9 与 4:3 电影正片同框展示样片
 │   └── readme/
 │       └── hero.svg              # 1960s 复古未来仓库头图
 ├── references/
