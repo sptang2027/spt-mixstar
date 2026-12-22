@@ -141,7 +141,7 @@ git clone https://github.com/sptang2027/spt-mixstar.git ~/.gemini/config/skills/
   <summary><strong>查看项目演进历程（全栈 Web 商业原型 → 开源 Agent Skill）</strong></summary>
   <br>
   <ul>
-    <li><strong>阶段一（完整前后端全栈产品）</strong>：<code>MixStar</code> 最初作为独立全栈 AI 影像 Web 应用开发并部署上线（在线展示站：<a href="https://mixstar-online.vercel.app/">mixstar-online.vercel.app</a>），包含 Next.js 前端交互、后端生图调度、数据库持久化与云端影库，以及早期 Stripe / 微信支付的完整购买闭环（Web 工程源码保持闭源私有）。</li>
+    <li><strong>阶段一（完整前后端全栈产品）</strong>：<code>MixStar</code> 最初作为独立全栈 AI 影像 Web 应用开发并部署上线（在线体验站：<a href="https://mixstar-online.vercel.app/">mixstar-online.vercel.app</a>），包含 Next.js 前端交互、后端生图调度、数据库持久化与云端影库，以及早期 Stripe / 微信支付的完整购买闭环。</li>
     <li><strong>阶段二（保留云端影库展示 + 自带 Key 试玩）</strong>：项目进入归档展示阶段后，关闭了支付计费与免费赠送额度，但<strong>仍保留完整后端与云端数据库</strong>——访客可自由注册登录、联网搜电影角色与真实场景、使用云端影库（<code>My Cinema</code>）归档，生图时按提示自带 Google Gemini / OpenAI API Key 或一键安装本开源 Skill（与无后端存储的轻量展示站 <code>HollyCut</code> 形成区分）。</li>
     <li><strong>阶段三（演进为轻量化开源 Agent Skill）</strong>：随着多 Agent 生态成熟，将整套经过实战打磨的选片、反幻觉事实核验、电影正片级提示词工程与三视角定妆设定图工作流沉淀为本开源 Skill——去掉注册、支付与服务器维护成本，直接在本地任意 Agent 中零门槛使用。</li>
   </ul>
